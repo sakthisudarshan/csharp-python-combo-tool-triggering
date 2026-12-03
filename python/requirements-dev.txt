@@ -29,7 +29,7 @@ beniget==0.5.0 ; python_version >= "3.6"
 gast==0.7.0 ; python_version >= "3.6"
 pydriller==2.10 ; python_version >= "3.5"
 ruff==0.16.6 ; python_version >= "3.7"
-complexipy==8.0.0 ; python_version >= "3.8"
+complexipy==9.0.0 ; python_version >= "3.8"
 # Opengrep               not a PyPI distribution -- see Tool Triggering (Synthetic Data)/opengrep/
 # Opengrep (taint mode)  not a PyPI distribution -- see Tool Triggering (Synthetic Data)/opengrep-taint/
 # Trivy                  not a PyPI distribution -- see Tool Triggering (Synthetic Data)/trivy/
